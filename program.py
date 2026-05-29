@@ -3,3 +3,4 @@ def my_superfunction():
 
 if __name__ == '__main__':
     my_superfunction()
+    print(1)
